@@ -1,0 +1,10 @@
+node_modules/
+dist/
+tmp-smoke-output/
+tmp-smoke-output-delay/
+tmp-smoke-output-status/
+tmp-smoke-output-wait/
+coverage/
+*.log
+*.tgz
+.DS_Store

@@ -1,0 +1,9 @@
+{
+	"id": "site-note",
+	"name": "Site Note",
+	"noteNameFormat": "{{title}}",
+	"path": "Overrides",
+	"noteContentFormat": "{{content}}",
+	"properties": [],
+	"triggers": ["https://nested.example.com/"]
+}

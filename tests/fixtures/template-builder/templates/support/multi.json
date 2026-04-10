@@ -1,0 +1,15 @@
+[
+	{
+		"id": "multi-a",
+		"name": "Multi A",
+		"noteNameFormat": "{{title}}",
+		"noteContentFormat": "{{content}}",
+		"properties": [],
+		"triggers": ["https://multi.example.com/a/"]
+	},
+	{
+		"noteNameFormat": "{{title}}",
+		"noteContentFormat": "{{content}}",
+		"properties": []
+	}
+]
