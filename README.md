@@ -13,7 +13,7 @@ It follows the same high-level execution path as the Obsidian Clipper extension:
 
 This repository is intentionally CLI-first. It is built for agents, scripts, and local automation, not for browser extension UI or cloud workflows.
 
-## Codex Skill
+## Agent Skill
 
 This repo also ships an installable skill at [skills/obclip](./skills/obclip).
 
