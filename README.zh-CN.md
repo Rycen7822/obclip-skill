@@ -15,9 +15,9 @@
 
 ## Codex Skill
 
-这个仓库同时包含一个可安装的 Codex skill，路径在 [skills/obclip](./skills/obclip)。
+这个仓库同时包含一个可安装的skill，路径在 [skills/obclip](./skills/obclip)。
 
-让另一个 Codex agent 一句话安装这套 skill：
+让你的 agent 一句话安装这套 skill：
 
 ```text
 Use $skill-installer to install the skill from https://github.com/Rycen7822/obclip-skill/tree/main/skills/obclip
