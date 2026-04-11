@@ -15,9 +15,9 @@ This repository is intentionally CLI-first. It is built for agents, scripts, and
 
 ## Codex Skill
 
-This repo also ships an installable Codex skill at [skills/obclip](./skills/obclip).
+This repo also ships an installable skill at [skills/obclip](./skills/obclip).
 
-One-line install prompt for another Codex agent:
+One-line install prompt for another your agent:
 
 ```text
 Use $skill-installer to install the skill from https://github.com/Rycen7822/obclip-skill/tree/main/skills/obclip
