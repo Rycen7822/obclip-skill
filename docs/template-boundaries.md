@@ -12,6 +12,22 @@ The fixed main path is:
 
 This means `obclip` is not a generic offline HTML renderer. It is a browser-driven clipper with a CLI wrapper.
 
+## npm Package Boundary
+
+The published package is a CLI distribution, not a general library contract.
+
+Consumers should rely on:
+
+- the `obclip` executable
+- documented CLI flags
+- the built-in default template shipped with the package
+
+Consumers should not rely on:
+
+- importing internal files from `src/`
+- importing vendored internals from `vendor/`
+- workspace-relative development paths that only exist in this repository
+
 ## Template Shape
 
 `obclip` keeps the upstream `Template` interface:

@@ -4,6 +4,9 @@
 
 `obclip` is a local CLI for clipping live web pages into Obsidian-compatible notes.
 
+Published package name: `@harris7/obclip`
+Installed command name: `obclip`
+
 It follows the same high-level execution path as the Obsidian Clipper extension:
 
 `URL -> live DOM extraction -> template build -> stdout / file / Obsidian`
@@ -28,6 +31,37 @@ This repository is intentionally CLI-first. It is built for agents, scripts, and
   - Playwright Chromium in default mode
   - or your own Chromium-family executable via `--browser-executable`
 
+### Install From npm
+
+Global install:
+
+```bash
+npm install -g @harris7/obclip
+obclip --help
+```
+
+Run without a global install:
+
+```bash
+npx @harris7/obclip --help
+npx @harris7/obclip https://example.com
+```
+
+Project-local install:
+
+```bash
+npm install @harris7/obclip
+npx @harris7/obclip https://example.com
+```
+
+If you want the default Playwright browser runtime, install Chromium once after package install:
+
+```bash
+npx playwright install chromium
+```
+
+If you always run with `--browser-executable`, the Playwright browser download is optional.
+
 ### Local Setup
 
 ```bash
@@ -47,7 +81,19 @@ npm test
 
 ## Quick Start
 
-Run directly from the repository:
+Run the installed package directly:
+
+```powershell
+obclip https://example.com
+```
+
+Run with `npx`:
+
+```powershell
+npx @harris7/obclip https://example.com
+```
+
+Run directly from the repository during development:
 
 ```powershell
 node .\dist\cli.cjs https://example.com
@@ -228,13 +274,15 @@ Windows path note:
 
 ### `obclip` command not found
 
-`npm run build` only creates `dist/cli.cjs`. It does not add `obclip` to `PATH`.
+`obclip` is available as a shell command only when the package is globally installed or linked.
 
 Use one of these:
 
 ```powershell
+obclip https://example.com
+npx @harris7/obclip https://example.com
+npm install -g @harris7/obclip
 node .\dist\cli.cjs https://example.com
-npx obclip https://example.com
 npm link
 obclip https://example.com
 ```
@@ -301,6 +349,7 @@ Detailed boundaries live in [docs/template-boundaries.md](./docs/template-bounda
 ## Project Docs
 
 - [docs/agent-browser-waiting.md](./docs/agent-browser-waiting.md)
+- [docs/publishing.md](./docs/publishing.md)
 - [docs/template-boundaries.md](./docs/template-boundaries.md)
 - [docs/vendor-maintenance.md](./docs/vendor-maintenance.md)
 

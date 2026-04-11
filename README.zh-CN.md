@@ -4,6 +4,9 @@
 
 `obclip` 是一个本地 CLI 工具，用来把网页裁剪为与 Obsidian 兼容的笔记。
 
+发布后的 npm 包名：`@harris7/obclip`
+安装后的命令名：`obclip`
+
 它遵循与 Obsidian Clipper 扩展相同的高层执行主链路：
 
 `URL -> live DOM 抽取 -> 模板构建 -> stdout / 文件 / Obsidian`
@@ -28,6 +31,37 @@
   - 默认模式使用 Playwright Chromium
   - 或通过 `--browser-executable` 指向你自己的 Chromium 系浏览器
 
+### 通过 npm 安装
+
+全局安装：
+
+```bash
+npm install -g @harris7/obclip
+obclip --help
+```
+
+不全局安装，直接运行：
+
+```bash
+npx @harris7/obclip --help
+npx @harris7/obclip https://example.com
+```
+
+安装到当前项目后再调用：
+
+```bash
+npm install @harris7/obclip
+npx @harris7/obclip https://example.com
+```
+
+如果你要使用默认的 Playwright 浏览器运行时，安装包后还需要执行一次：
+
+```bash
+npx playwright install chromium
+```
+
+如果你始终通过 `--browser-executable` 使用自己的浏览器，这一步可以跳过。
+
 ### 本地安装
 
 ```bash
@@ -46,6 +80,18 @@ npm test
 ```
 
 ## 快速开始
+
+安装后的直接调用：
+
+```powershell
+obclip https://example.com
+```
+
+通过 `npx` 调用：
+
+```powershell
+npx @harris7/obclip https://example.com
+```
 
 直接在仓库里运行：
 
@@ -228,13 +274,15 @@ Windows 路径说明：
 
 ### PowerShell 提示 `obclip` 不是内部或外部命令
 
-`npm run build` 只会生成 `dist/cli.cjs`，不会自动把 `obclip` 注册进 `PATH`。
+只有在全局安装或 `npm link` 之后，`obclip` 才会作为终端命令出现在 `PATH` 中。
 
 你可以这样用：
 
 ```powershell
+obclip https://example.com
+npx @harris7/obclip https://example.com
+npm install -g @harris7/obclip
 node .\dist\cli.cjs https://example.com
-npx obclip https://example.com
 npm link
 obclip https://example.com
 ```
@@ -301,6 +349,7 @@ obclip https://example.com
 ## 项目文档
 
 - [docs/agent-browser-waiting.md](./docs/agent-browser-waiting.md)
+- [docs/publishing.md](./docs/publishing.md)
 - [docs/template-boundaries.md](./docs/template-boundaries.md)
 - [docs/vendor-maintenance.md](./docs/vendor-maintenance.md)
 

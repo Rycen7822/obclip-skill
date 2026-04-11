@@ -1,21 +1,41 @@
 {
-  "name": "obclip",
+  "name": "@harris7/obclip",
   "version": "0.1.0",
   "description": "CLI tool for clipping live web pages into Obsidian-compatible notes.",
-  "private": true,
+  "license": "MIT",
+  "author": "Rycen7822",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rycen7822/obclip-skill.git"
+  },
+  "homepage": "https://github.com/Rycen7822/obclip-skill#readme",
+  "bugs": {
+    "url": "https://github.com/Rycen7822/obclip-skill/issues"
+  },
+  "keywords": [
+    "obsidian",
+    "cli",
+    "clipper",
+    "markdown",
+    "playwright"
+  ],
   "bin": {
-    "obclip": "./dist/cli.cjs"
+    "obclip": "dist/cli.cjs"
   },
   "files": [
     "dist",
-    "src/templates"
+    "src/templates",
+    "docs",
+    "README.zh-CN.md",
+    "LICENSE"
   ],
   "engines": {
     "node": ">=18"
   },
   "scripts": {
     "build": "node scripts/build-cli.mjs",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
     "typecheck": "tsc --noEmit",
     "test": "vitest run --passWithNoTests",
     "test:watch": "vitest --passWithNoTests"

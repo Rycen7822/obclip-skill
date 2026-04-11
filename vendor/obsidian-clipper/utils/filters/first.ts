@@ -1,7 +1,7 @@
 // Vendored from obsidianmd/obsidian-clipper
 // Source: src/utils/filters/first.ts
 // Vendored on: 2026-04-09
-// Patch: none
+// Patch: plain strings no longer log JSON parse noise in CLI mode
 export const first = (str: string): string => {
 	// Return empty string as-is without attempting to parse
 	if (str === '') {
@@ -13,8 +13,8 @@ export const first = (str: string): string => {
 		if (Array.isArray(array) && array.length > 0) {
 			return array[0].toString();
 		}
-	} catch (error) {
-		console.error('Error parsing JSON in first filter:', error);
+	} catch {
+		return str;
 	}
 	return str;
 };

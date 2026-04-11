@@ -1,7 +1,7 @@
 // Vendored from obsidianmd/obsidian-clipper
 // Source: src/utils/filters/join.ts
 // Vendored on: 2026-04-09
-// Patch: none
+// Patch: plain strings no longer log JSON parse noise in CLI mode
 export const join = (str: string, param?: string): string => {
 	// Return early if input is empty or invalid
 	if (!str || str === 'undefined' || str === 'null') {
@@ -11,8 +11,7 @@ export const join = (str: string, param?: string): string => {
 	let array;
 	try {
 		array = JSON.parse(str);
-	} catch (error) {
-		console.error('Error parsing JSON in join filter:', error);
+	} catch {
 		return str;
 	}
 

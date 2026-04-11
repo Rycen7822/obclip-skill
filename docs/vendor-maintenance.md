@@ -110,6 +110,12 @@ node dist/cli.cjs https://example.com
 node dist/cli.cjs https://example.com --output .\tmp\
 ```
 
+Before publishing to npm, also verify the packed artifact:
+
+```bash
+npm pack --dry-run
+```
+
 If the change touches Obsidian open behavior, verify both cases:
 
 - Obsidian CLI available
