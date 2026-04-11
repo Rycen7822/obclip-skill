@@ -13,6 +13,21 @@ It follows the same high-level execution path as the Obsidian Clipper extension:
 
 This repository is intentionally CLI-first. It is built for agents, scripts, and local automation, not for browser extension UI or cloud workflows.
 
+## Codex Skill
+
+This repo also ships an installable Codex skill at [skills/obclip](./skills/obclip).
+
+One-line install prompt for another Codex agent:
+
+```text
+Use $skill-installer to install the skill from https://github.com/Rycen7822/obclip-skill/tree/main/skills/obclip
+```
+
+Install entrypoint files:
+
+- [docs/install-obclip-skill.md](./docs/install-obclip-skill.md)
+- [docs/install-obclip-skill.txt](./docs/install-obclip-skill.txt)
+
 ## Highlights
 
 - Extracts the live DOM through Playwright instead of relying on raw fetched HTML.
@@ -348,6 +363,7 @@ Detailed boundaries live in [docs/template-boundaries.md](./docs/template-bounda
 
 ## Project Docs
 
+- [docs/install-obclip-skill.md](./docs/install-obclip-skill.md)
 - [docs/agent-browser-waiting.md](./docs/agent-browser-waiting.md)
 - [docs/publishing.md](./docs/publishing.md)
 - [docs/template-boundaries.md](./docs/template-boundaries.md)

@@ -13,6 +13,21 @@
 
 这个仓库是典型的 CLI-first 项目，主要面向 agent、脚本和本地自动化，不包含浏览器扩展 UI 或云端工作流。
 
+## Codex Skill
+
+这个仓库同时包含一个可安装的 Codex skill，路径在 [skills/obclip](./skills/obclip)。
+
+让另一个 Codex agent 一句话安装这套 skill：
+
+```text
+Use $skill-installer to install the skill from https://github.com/Rycen7822/obclip-skill/tree/main/skills/obclip
+```
+
+可直接给 agent 查看的安装入口文件：
+
+- [docs/install-obclip-skill.zh-CN.md](./docs/install-obclip-skill.zh-CN.md)
+- [docs/install-obclip-skill.txt](./docs/install-obclip-skill.txt)
+
 ## 功能亮点
 
 - 通过 Playwright 打开页面并抽取 live DOM，而不是只抓原始 HTML。
@@ -348,6 +363,7 @@ obclip https://example.com
 
 ## 项目文档
 
+- [docs/install-obclip-skill.zh-CN.md](./docs/install-obclip-skill.zh-CN.md)
 - [docs/agent-browser-waiting.md](./docs/agent-browser-waiting.md)
 - [docs/publishing.md](./docs/publishing.md)
 - [docs/template-boundaries.md](./docs/template-boundaries.md)
